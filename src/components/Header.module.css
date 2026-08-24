@@ -1,0 +1,89 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px clamp(16px, 4vw, 42px);
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 750;
+    letter-spacing: -0.03em;
+    color: #0A2E2E;
+    text-decoration: none;
+  }
+  
+  .logoIcon {
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary), #14B8A6);
+    color: white;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 10px 20px rgba(13,122,122,0.2);
+  }
+  
+  .navLinks {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+    flex-wrap: wrap;
+  }
+  
+  .navLinks a {
+    color: inherit;
+    text-decoration: none;
+  }
+  
+  .navLinks a:hover,
+  .active {
+    color: var(--primary-dark);
+  }
+  
+  .actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .iconBtn {
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    box-shadow: var(--soft-shadow);
+    color: var(--primary-dark);
+    display: grid;
+    place-items: center;
+  }
+  
+  .btn {
+    border: none;
+    border-radius: 999px;
+    height: 38px;
+    padding: 0 20px;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  
+  .btnPrimary {
+    color: white;
+    background: linear-gradient(135deg, var(--primary), #14B8A6);
+    box-shadow: 0 8px 18px rgba(13,122,122,0.25);
+  }
